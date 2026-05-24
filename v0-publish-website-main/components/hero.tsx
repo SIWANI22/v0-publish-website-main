@@ -91,7 +91,7 @@ export function Hero() {
             View Projects
           </Link>
           <Link
-            href="#"
+            href="/Siwani_Sapkota_BA_Resume.pdf"
             className="text-[0.72rem] font-semibold tracking-[0.1em] uppercase px-8 py-3 rounded-[var(--r)] border border-[var(--gold-b)] text-[var(--text)] hover:border-[var(--gold)] hover:text-[var(--gold)] hover:-translate-y-0.5 transition-all whitespace-nowrap inline-block"
           >
             Download Resume ↓
